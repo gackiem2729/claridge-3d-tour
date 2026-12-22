@@ -1,0 +1,34 @@
+====================================================================
+  HOW TO HOST THIS 3D TOUR & EMBED AS AN IFRAME
+====================================================================
+
+This folder is a 100% STATIC WEBSITE (no backend or Matterport
+subscription needed). Upload the entire folder to ANY web host:
+
+OPTION 1 — FREE HOSTING (Cloudflare Pages / Netlify / GitHub Pages)
+  1. Go to Cloudflare Pages (pages.cloudflare.com) or Netlify Drop
+     (app.netlify.com/drop) or create a GitHub Pages repository.
+  2. Drag & drop (or git push) this entire folder.
+  3. You will immediately get a live HTTPS URL, e.g.:
+       https://your-tour.pages.dev/
+
+OPTION 2 — YOUR OWN WEBSITE HOSTING (cPanel / FTP / S3 / Nginx)
+  1. Upload this entire folder into a subfolder on your server, e.g.:
+       /public_html/tours/Web_Claridge_Client_-_671_Hosta_Dr._high_Secure/
+  2. Your tour is live at:
+       https://yourdomain.com/tours/Web_Claridge_Client_-_671_Hosta_Dr._high_Secure/
+
+EMBED ON ANY WEBSITE (WordPress, Wix, Webflow, Shopify, HTML)
+  Paste this 1-line iframe snippet into any page:
+
+  <iframe
+    src="https://yourdomain.com/tours/Web_Claridge_Client_-_671_Hosta_Dr._high_Secure/"
+    width="100%"
+    height="650"
+    style="border:0; border-radius:12px;"
+    allow="fullscreen"
+    allowfullscreen>
+  </iframe>
+
+Open embed_demo.html on your web server to preview the live iframe!
+====================================================================
